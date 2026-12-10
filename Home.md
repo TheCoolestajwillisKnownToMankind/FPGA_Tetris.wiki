@@ -6,7 +6,7 @@ Welcome to the FPGA_Tetris wiki!
 
 > **Demo video:** TODO: paste the YouTube link here
 >
-> **Source code:** TODO: link to this GitHub repository
+> **Source code:** [Github](https://github.com/TheCoolestajwillisKnownToMankind/FPGA_Tetris.git)
 
 ![The game running on the board](images/TODO_board_photo.jpg)
 *TODO: photo of the board and monitor while the game is running.*
