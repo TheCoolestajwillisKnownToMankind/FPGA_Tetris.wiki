@@ -46,7 +46,7 @@ We wanted to build a playable version of Tetris completely in hardware on a DE1-
 
 **Finite state machines.** The game is controlled by a finite state machine (FSM): a small circuit that is always in one named state and moves to another state when a condition is true.
 
-**Debouncing.** A mechanical button bounces between pressed and not pressed for a few milliseconds when it is pressed. Without debouncing, one press could look like many presses.
+**Debouncing.** A mechanical button bounces between pressed and not pressed for a few milliseconds when it is pressed. Without debouncing, one press could look like many presses. (Technically was not necessary due to the buttons already being debounced)
 
 **Spiral development model.** We built the project in repeating loops of plan, build, test and review, adding more each loop. See [section 5](#5-how-we-built-it-development-process).
 
