@@ -225,18 +225,26 @@ We used the spiral model: each loop was plan, build, test and review, and each l
 
 ## 6. Results
 
-**It works on the board.** The game spawns pieces, moves and rotates them with the buttons, locks them, clears rows, shows the score on the HEX displays, ends when the stack fills up and restarts from the title state. 
-
+**It works on the board.** The game spawns pieces, moves and rotates them with the buttons, locks them, clears rows, shows the score on the HEX displays, ends when the stack fills up and restarts from the title state. (TODO: check each of these on the board and delete anything you have not seen work.)
+ 
 TODO: add 2 or 3 photos or screenshots here (title screen, mid game, a row clear, game over).
+ 
+**Feature videos.** TODO: replace each link with your own. Each clip also sits next to the text that explains it, so a reader can find it either way.
+ 
+| Feature | What to watch for | Video |
+|---|---|---|
+| Full demo | Title screen, start, moving, rotating, locking, clearing rows | [Watch on YouTube](TODO) |
+| Four rows at once (a "Tetris") | The four full rows disappear together and the score goes up by 4 (our score counts lines, with no bonus for a Tetris) | [Watch](TODO) |
+| Game over | The stack reaches the top and the game stops. Flipping SW[0] down and up starts a new game | [Watch](TODO) |
+| TODO: other features | for example both rotation directions, fast fall, the colors | [Watch](TODO) |
 
-**Design size.** TODO: copy these from the Quartus Compilation Report, Flow Summary, after a final compile:
+**Design size.** 
 
 | Item | Value |
 |---|---|
 | Logic utilization (ALMs) | 2,041 |
 | Registers | 652 |
 | Block Memory Bits | 2,359,296 |
-| Fmax at the 50 MHz clock | TODO (from the Timing Analyzer) |
 
 **Other numbers**
 
