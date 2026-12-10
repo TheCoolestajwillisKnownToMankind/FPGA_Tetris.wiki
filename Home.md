@@ -279,7 +279,7 @@ We built a playable Tetris in Verilog on the DE1-SoC, with the game rules, the s
 |---|---|---|
 | VGA driver, frame buffer driver, frame memory (`vga_driver.v`, `vga_frame_driver.v`, `vga_frame.v`, `vga_frame.qip`, `image.mif`) | Used as provided | Nothing. [Link to files](TODO) |
 | Example top level (`vga_driver_to_frame_buf.v`) | Same module name and ports; the contents are ours | Replaced the pixel test with our game |
-| Debounce module (`debounce.v`) | Used for all four buttons through `input_cond.v` | Two bug fixes and a longer window, shown below. [Link to the lines](TODO) |
+| Debounce module (`debounce.v`) | Used for all four buttons through `input_cond.v` | Two bug fixes and a longer window, shown below. |
 
 Changes we made to the professor's `debounce.v`:
 
