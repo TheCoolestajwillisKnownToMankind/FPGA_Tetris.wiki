@@ -8,7 +8,9 @@ Welcome to the FPGA_Tetris wiki!
 >
 > **Source code:** [Github](https://github.com/TheCoolestajwillisKnownToMankind/FPGA_Tetris.git)
 
-<img width="2597" height="664" alt="image_2026-12-11_131536407" src="https://github.com/user-attachments/assets/630c6650-1560-4501-b121-a9d59946eb03" />
+<img width="1305" height="664" alt="image_2026-12-11_131720707" src="https://github.com/user-attachments/assets/f0695e90-0238-49ef-bd05-4c732ffa9645" />
+<img width="1295" height="717" alt="image_2026-12-11_131727861" src="https://github.com/user-attachments/assets/86653f6f-3ac0-4808-84eb-2b0e518b9467" />
+
 
 ## Contents
 
