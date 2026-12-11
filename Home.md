@@ -303,6 +303,4 @@ SW_db is also cleared on reset now.
 - Tetris rules and piece shapes: standard game rules. The rotation tables in `piece_rom.v` were written by us for a 4 x 4 box.
 - DE1-SoC board documentation: [Terasic DE1-SoC User Manual](https://manuals.plus/m/49a5d94cd8990bd10b9579b3cb83fdf98fe0056da7ac3f11a3a615e6472d19ae).
 
-**AI assistance.** We used Claude (Anthropic) for help interpreting our professors' files and writing testbenches to test our Verilog code. All code was run and tested by us, and we can explain every part of it.
-
-**Who did what.** TODO: one or two sentences on each team member's part.
+**AI assistance.** We used Claude (Anthropic) for help interpreting our professors' files, writing testbenches to test our Verilog code, and assistance in fixing bugs. All code was run and tested by us, and we can explain every part of it.
