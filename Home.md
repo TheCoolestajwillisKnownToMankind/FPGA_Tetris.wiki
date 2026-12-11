@@ -234,8 +234,8 @@ TODO: add 2 or 3 photos or screenshots here (title screen, mid game, a row clear
 | Feature | What to watch for | Video |
 |---|---|---|
 | Full demo | Title screen, start, moving, rotating, locking, clearing rows | [Watch on YouTube](https://youtu.be/ZOjebzOEg6s?si=UnJIgOY9ppqNFcu6) |
-| Four rows at once (a "Tetris") | The four full rows disappear together and the score goes up by 4 (our score counts lines, with no bonus for a Tetris) | [Watch](https://youtu.be/ZOjebzOEg6s?si=UnJIgOY9ppqNFcu6) |
-| Game over | The stack reaches the top and the game stops. Flipping SW[0] down and up starts a new game | [Watch](https://youtu.be/ZOjebzOEg6s?si=UnJIgOY9ppqNFcu6) |
+| Four rows at once (a "Tetris") (3:45) | The four full rows disappear together and the score goes up by 4 (our score counts lines, with no bonus for a Tetris) | [Watch](https://youtu.be/ZOjebzOEg6s?si=UnJIgOY9ppqNFcu6) |
+| Game over (3:02) | The stack reaches the top and the game stops. Flipping SW[0] down and up starts a new game | [Watch](https://youtu.be/ZOjebzOEg6s?si=UnJIgOY9ppqNFcu6) |
 
 **Design size.** 
 
