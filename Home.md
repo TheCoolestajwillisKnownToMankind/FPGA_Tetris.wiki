@@ -8,8 +8,7 @@ Welcome to the FPGA_Tetris wiki!
 >
 > **Source code:** [Github](https://github.com/TheCoolestajwillisKnownToMankind/FPGA_Tetris.git)
 
-![The game running on the board](images/TODO_board_photo.jpg)
-*TODO: photo of the board and monitor while the game is running.*
+<img width="2597" height="664" alt="image_2026-12-11_131536407" src="https://github.com/user-attachments/assets/630c6650-1560-4501-b121-a9d59946eb03" />
 
 ## Contents
 
