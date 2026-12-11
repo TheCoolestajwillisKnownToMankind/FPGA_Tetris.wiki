@@ -4,7 +4,7 @@ Welcome to the FPGA_Tetris wiki!
 **ECE 287 final project, Miami University** 
 **Team:** A.J. Willis and Gavin Jelen-Kelly
 
-> **Demo video:** [Youtube](https://www.youtube.com/watch?v=-WAZx79imZw)
+> **Demo video:** [Youtube](https://youtu.be/ZOjebzOEg6s?si=UnJIgOY9ppqNFcu6)
 >
 > **Source code:** [Github](https://github.com/TheCoolestajwillisKnownToMankind/FPGA_Tetris.git)
 
@@ -233,9 +233,9 @@ TODO: add 2 or 3 photos or screenshots here (title screen, mid game, a row clear
  
 | Feature | What to watch for | Video |
 |---|---|---|
-| Full demo | Title screen, start, moving, rotating, locking, clearing rows | [Watch on YouTube](https://www.youtube.com/watch?v=-WAZx79imZw) |
-| Four rows at once (a "Tetris") | The four full rows disappear together and the score goes up by 4 (our score counts lines, with no bonus for a Tetris) | [Watch](https://www.youtube.com/watch?v=-WAZx79imZw) |
-| Game over | The stack reaches the top and the game stops. Flipping SW[0] down and up starts a new game | [Watch](https://www.youtube.com/watch?v=-WAZx79imZw) |
+| Full demo | Title screen, start, moving, rotating, locking, clearing rows | [Watch on YouTube](https://youtu.be/ZOjebzOEg6s?si=UnJIgOY9ppqNFcu6) |
+| Four rows at once (a "Tetris") | The four full rows disappear together and the score goes up by 4 (our score counts lines, with no bonus for a Tetris) | [Watch](https://youtu.be/ZOjebzOEg6s?si=UnJIgOY9ppqNFcu6) |
+| Game over | The stack reaches the top and the game stops. Flipping SW[0] down and up starts a new game | [Watch](https://youtu.be/ZOjebzOEg6s?si=UnJIgOY9ppqNFcu6) |
 
 **Design size.** 
 
